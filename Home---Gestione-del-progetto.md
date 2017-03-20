@@ -1,4 +1,4 @@
-## Gestione del progetto
+## WORK BREAKDOWN STRUCTURE (WBS)
 
 #### 1. PIANIFICAZIONE:
 
