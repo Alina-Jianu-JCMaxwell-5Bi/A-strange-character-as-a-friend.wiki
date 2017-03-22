@@ -78,7 +78,7 @@
       
       R2. CHIUSURA DI PROGETTO:
 
-| fgdfgdfgf |
+|               |               |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
