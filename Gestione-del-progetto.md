@@ -78,7 +78,7 @@
       
       R2. CHIUSURA DI PROGETTO:
 
-
+---------------------------------
 | First Header    Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
