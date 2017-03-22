@@ -16,13 +16,7 @@
             - Lavarier: 
          
       PI.4. DEFINIZIONE PROPOSTA DI PROGETTO:
-      
-|               |               |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-|               |               |
-|---------------|---------------|
-| Content Cell  | Content Cell  |
+ 
       
 #### 2. PROGETTAZIONE:
 
