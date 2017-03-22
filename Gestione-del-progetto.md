@@ -2,21 +2,26 @@
 
 #### 1. PIANIFICAZIONE:
 
-      PI1. ANALISI ESIGENZE:
+      PI.1. ANALISI ESIGENZE:
       
-      PI2. STIMA TEMPI:
+      PI.2. STIMA TEMPI:
             - Ore complessive: 400
             - Ore al giorno: 4
             - Ore impiegate per lo studio softwares utilizzati: 100
             - Ore impiegate per la documentazione: 50
             
-      PI3. STIMA COSTI:
+      PI.3. STIMA COSTI:
             - Green Screen: 12e
             - Scatola/Regalo: 
             - Lavarier: 
          
-      P4. DEFINIZIONE PROPOSTA DI PROGETTO:
+      PI.4. DEFINIZIONE PROPOSTA DI PROGETTO:
       
+|               |               |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+|---------------|---------------|
+| Content Cell  | Content Cell  |
       
 #### 2. PROGETTAZIONE:
 
@@ -77,8 +82,3 @@
       R1. MONITORAGGIO FINALE:
       
       R2. CHIUSURA DI PROGETTO:
-
-|               |               |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
