@@ -2,25 +2,25 @@
 
 #### 1. PIANIFICAZIONE:
 
-      1. ANALISI ESIGENZE:
+      PI1. ANALISI ESIGENZE:
       
-      2. STIMA TEMPI:
+      PI2. STIMA TEMPI:
             - Ore complessive: 400
             - Ore al giorno: 4
             - Ore impiegate per lo studio softwares utilizzati: 100
             - Ore impiegate per la documentazione: 50
             
-      3. STIMA COSTI:
+      PI3. STIMA COSTI:
             - Green Screen: 12e
             - Scatola/Regalo: 
             - Lavarier: 
          
-      4. DEFINIZIONE PROPOSTA DI PROGETTO:
+      P4. DEFINIZIONE PROPOSTA DI PROGETTO:
       
       
 #### 2. PROGETTAZIONE:
 
-      1. COSTITUZIONE DEL TEAM DI PROGETTO:
+      PR1. COSTITUZIONE DEL TEAM DI PROGETTO:
             1. Consulenti esterni specializzati: 
                   1. Professori:
                         1. Maiolati Stefania
@@ -33,47 +33,47 @@
                   3. Altri membri del team:
                         1. Gulmini Alessio
                         
-      2. PROGETTAZIONE ESECUTIVA:
+      PR2. PROGETTAZIONE ESECUTIVA:
       
-      3. SELEZIONE FORNITURA:
+      PR3. SELEZIONE FORNITURA:
       
-      4. SELEZIONE FORNITORI:
+      PR4. SELEZIONE FORNITORI:
       
-      5. APPROVAZIONE BUDGET SPESA MATERIALI:
+      PR5. APPROVAZIONE BUDGET SPESA MATERIALI:
       
       
 #### 3. REALIZZAZIONE:
 
-      1. SVILUPPO SOFTWARE PERSONALIZZATO:
+      R1. SVILUPPO SOFTWARE PERSONALIZZATO:
       
-      2. ACQUISIZIONE HARDWARE:
+      R2. ACQUISIZIONE HARDWARE:
       
-      3. ACQUISIZIONE SOFTWARE:
+      R3. ACQUISIZIONE SOFTWARE:
       
-      4. REALIZZAZIONE SOTTOINSIEMI:
+      R4. REALIZZAZIONE SOTTOINSIEMI:
       
-      5. COLLAUDO DEL SISTEMA:
+      R5. COLLAUDO DEL SISTEMA:
       
       
 #### 4. DISPIEGAMENTO:
 
-      1. REALIZZAZIONE MANUALI OPERATIVI:
+      D1. REALIZZAZIONE MANUALI OPERATIVI:
       
-      2.PREDISPOSIZIONE BANCHE DATI:
+      D2.PREDISPOSIZIONE BANCHE DATI:
       
-      3. FORMAZIONE OPERATORI:
+      D3. FORMAZIONE OPERATORI:
       
-      4. CONFIGURAZIONE PROCESSI: 
+      D4. CONFIGURAZIONE PROCESSI: 
       
-      5. CONFIGURAZIONE UTENTI:
+      D5. CONFIGURAZIONE UTENTI:
       
-      6. AVVIO ESERCIZIO:
+      D6. AVVIO ESERCIZIO:
       
-      7. COLLAUDO OUTPUT DI PROGETTO:
+      D7. COLLAUDO OUTPUT DI PROGETTO:
       
       
 #### 5. REVISIONE FINALE:
 
-      1. MONITORAGGIO FINALE:
+      R1. MONITORAGGIO FINALE:
       
-      2. CHIUSURA DI PROGETTO:
+      R2. CHIUSURA DI PROGETTO:
