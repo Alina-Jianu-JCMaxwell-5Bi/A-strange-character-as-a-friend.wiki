@@ -1,15 +1,23 @@
 ## PRODUCT BREAKDOWN STRUCTURE (PBS)
 
 #### 1. PIANIFICAZIONE:
+L’attività di pianificazione è la prima che viene avviata e si chiude con la realizzazione del “Piano di
+progetto” e la sua valutazione. L’approvazione del piano comporta solitamente il finanziamento della
+proposta e l’avvio al progetto, mentre la mancata approvazione determina la bocciatura dell’idea.
 
       PI.1. ANALISI ESIGENZE:
-      
+            la pianificazione inizia con l’individuazione e l’analisi delle esigenze o obiettivi aziendali, per alcuni
+            progetti può essere necessaria un’approvazione dei risultati della fase per autorizzare la prosecuzione
+            delle attività.
       PI.2. STIMA TEMPI:
             - Ore complessive: 400
             - Ore al giorno: 4
             - Ore impiegate per lo studio softwares utilizzati: 100
             - Ore impiegate per la documentazione: 50
-            
+            in base agli obiettivi definiti nell’attività precedente viene predisposta una valutazione dei tempi e dei
+            costi. In caso di progetti innovativi o complessi questa fase può richiedere uno studio di fattibilità, per                
+            cui può comportare ulteriori costi. Per alcuni progetti può essere necessaria un’approvazione dei costi
+            previsti per autorizzare la prosecuzione delle attività.
       PI.3. STIMA COSTI:
             - Green Screen: 12e
             - Scatola/Regalo: 
