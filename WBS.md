@@ -1,7 +1,0 @@
-WBS
-DIAGRAMMA DI GANTT
-RETICOLO DI PERT
-ANALISI ESIGENZE
-P.I.D. (Project Charter)
-Architettura
-Risorse
