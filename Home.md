@@ -1,1 +1,6 @@
-Welcome to the A-strange-character-as-a-friend wiki!
+Installazione softwares:
+1. Installare Autodesk Maya 2016 da qui https://www.autodesk.com/education/free-software/maya
+2. Installare Adobe After Effects CS5 http://www.adobe.com/it/products/aftereffects.html
+
+Tutorial creazione personaggio 3D:
+vedi video allegato
