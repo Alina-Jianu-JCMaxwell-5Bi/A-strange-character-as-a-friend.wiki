@@ -7,7 +7,7 @@ Questa sezione è dedicata alla stima dei tempi e dei costi di realizzazione.
 - [WBS](https://github.com/Alina-Jianu-JCMaxwell-5Bi/A-strange-character-as-a-friend/blob/master/WBS.docx)
 - [Risorse](https://github.com/Alina-Jianu-JCMaxwell-5Bi/A-strange-character-as-a-friend/blob/master/Risorse.png)
 
-#### Stima dei tampi
+#### Stima dei tempi
 - Ore complessive: 400
 - Ore al giorno: 4
 - Ore impiegate per lo studio softwares utilizzati: 100
