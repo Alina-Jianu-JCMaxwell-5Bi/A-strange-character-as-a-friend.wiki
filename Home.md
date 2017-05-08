@@ -5,7 +5,7 @@ Installazione softwares:
 Tutorial creazione personaggio 3D:<br>
 vedi video allegato
 
-# STIMA TEMPI:
+## STIMA TEMPI
 - Ore complessive: 400
 - Ore al giorno:
 - Ore impiegate per lo studio softwares utilizzati:
