@@ -1,1 +1,3 @@
-.
+Pianificazione
+Progettazione
+Realizzazione
