@@ -3,6 +3,6 @@ In questa fase viene prodotto un documento contenente le informazione utili a tu
 2. descrizione delle fasi verso terzi in modo da ottenere pareri e consigli
 3. descrizione di quello che verrà prodotto, in modo da, se necessario, distribuire il lavoro tra membri del team
 
-----------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
 
 
