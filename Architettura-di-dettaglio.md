@@ -7,7 +7,7 @@ In questa fase viene prodotto un documento contenente le informazione utili a tu
 
 ***
 
-_rghrdhdrh_
-------------------------------
+
+______________________________
 ||     sggsjj   |      erwrw||
-------------------------------
+______________________________
