@@ -8,5 +8,5 @@ In questa fase viene prodotto un documento contenente le informazione utili a tu
 ***
 
 ------------------------------
-     sggsjj   ||        erwrw
+     sggsjj   |      erwrw
 ------------------------------
