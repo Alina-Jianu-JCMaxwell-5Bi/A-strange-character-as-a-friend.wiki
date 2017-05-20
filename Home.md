@@ -21,3 +21,22 @@
 	<td>Terzo sottopreventivo</td>
 	<td>2000</td>
 </tr>
+
+ID	Descrizione	Totale
+123	Preventivo principale	12500
+ 	2007-01-02	Primo sottopreventivo	1500
+ 	2007-02-03	Secondo sottopreventivo	4500
+ 	2007-03-04	Terzo sottopreventivo	6000
+HTML
+
+`
+
+ID	Descrizione	Totale
+123	Preventivo principale	12500
+ 	2007-01-02	Primo sottopreventivo	1500
+ 	2007-02-03	Secondo sottopreventivo	4500
+ 	2007-03-04	Terzo sottopreventivo	6000
+456	Altro preventivo principale	3500
+ 	2007-01-02	Primo sottopreventivo	500
+ 	2007-02-03	Secondo sottopreventivo	1000
+ 	2007-03-04	Terzo sottopreventivo	2000`
