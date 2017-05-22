@@ -1,3 +1,5 @@
+![](https://github.com/Alina-Jianu-JCMaxwell-5Bi/A-strange-character-as-a-friend/blob/master/Bob%20screenshots/15.png)
+
 WBS
 (Work Breakdown Structure)
 
