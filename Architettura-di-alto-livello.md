@@ -1,0 +1,1 @@
+Il documento che è stato prodotto in questa sottofase si trova [qui](https://github.com/Alina-Jianu-JCMaxwell-5Bi/A-strange-character-as-a-friend/blob/master/PIANIFICAZIONE/Architettura%20di%20alto%20livello.docx).
